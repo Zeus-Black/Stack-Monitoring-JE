@@ -2,6 +2,11 @@
 
 Une stack complète de monitoring pour infrastructure Docker avec exposition web via reverse proxy.
 
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
+
 ## Vue d'ensemble
 
 Le monitoring d'infrastructure est essentiel pour maintenir des services fiables et performants. Cette stack permet de surveiller complètement votre infrastructure en temps réel avec une approche professionnelle.
@@ -19,22 +24,6 @@ Node Exporter est un agent qui s'exécute sur le serveur et expose les métrique
 
 **cAdvisor** : Collecte des métriques des conteneurs Docker
 cAdvisor (Container Advisor) de Google analyse automatiquement les ressources utilisées par chaque conteneur Docker. Il fournit des métriques détaillées sur l'utilisation CPU, mémoire, réseau et stockage de chaque conteneur, permettant un monitoring granulaire des applications containerisées.
-
-## Architecture
-
-```
-┌─────────────────┐    ┌──────────────┐    ┌─────────────┐
-│   Node Export   │───▶│  Prometheus  │───▶│   Grafana   │
-└─────────────────┘    └──────────────┘    └─────────────┘
-┌─────────────────┐           │                    │
-│    cAdvisor     │───────────┘                    │
-└─────────────────┘                                │
-                                                   │
-┌─────────────────┐                                │
-│ Reverse Proxy   │◀───────────────────────────────┘
-│ (Nginx)         │
-└─────────────────┘
-```
 
 ## Architecture
 
